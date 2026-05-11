@@ -72,7 +72,7 @@ navLinks.forEach(link => {
 
 // --- Typewriter Effect ---
 const typewriterElement = document.querySelector('.typewriter');
-const words = ["Ingénieur Logiciel", "Designer UI/UX", "Créateur Web"];
+const words = ["Consultant en Dév. Local", "Expert Planification", "Gestionnaire de Projets"];
 let wordIndex = 0;
 let charIndex = 0;
 let isDeleting = false;
